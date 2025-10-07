@@ -1,0 +1,446 @@
+* {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.signup {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.cart {
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.cart form {
+
+  padding: 1rem;
+  width: 100%;
+}
+
+.cart .input-group {
+  display: flex;
+  flex-direction: column;
+
+}
+
+#pass::placeholder {
+  font-size: 20px;
+  /* color: black; */
+  font-weight: bold;
+}
+
+.input-group input {
+  /* font-size: 10px; */
+  padding: 16px 8px;
+  border: 2px solid #ccc;
+  margin-bottom: 10px;
+  outline: none;
+  transition: all .3s ease;
+  border-radius: 8px;
+}
+
+.input-group input:focus {
+  border: 2px solid blue;
+  box-shadow: 0px 0px 6px rgb(47, 47, 129);
+}
+
+.input-group label {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.cart button {
+  background-color: blue;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  padding: 16px 8px;
+  border-radius: 8px;
+}
+
+.text {
+  font-size: 20px;
+}
+
+/* ----------------------------------
+         Navigation
+---------------------------------- */
+#root {
+  position: relative;
+}
+
+nav {
+  display: flex;
+  width: 100%;
+  position: fixed;
+  top: 0px;
+  height: 100px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: purple;
+  z-index: 5;
+}
+
+header {
+  margin-bottom: 105px;
+
+}
+
+nav .logo {
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  border-radius: 50px;
+  margin-left: 5%;
+
+}
+
+nav .logo img {
+  width: 100px;
+  height: 100px;
+}
+
+nav ul {
+  display: flex;
+  gap: 50px;
+}
+
+
+ul li {
+  list-style: none;
+}
+
+ul li a {
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.active {
+  background-color: white;
+  color: purple;
+  border-radius: 10px;
+}
+
+ul li a:hover {
+  background-color: white;
+  color: purple;
+  border-radius: 10px;
+}
+
+nav .hamb {
+  display: none;
+  margin-right: 15px;
+
+}
+
+/* mobile  */
+@media (max-width:576px) {
+  nav ul {
+    gap: 5px;
+    display: none;
+
+  }
+
+  nav .hamb {
+    display: block;
+  }
+
+  article .cards .box {
+    width: 90%;
+  }
+}
+
+.toggle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  background-color: purple;
+  color: white;
+  position: absolute;
+  max-height: 300px;
+  width: 100%;
+  top: 100px;
+  margin-bottom: 40px;
+  user-select: none;
+}
+
+
+/* Create group  */
+
+.createblog {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.textgroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.textgroup input {
+  padding: 15px 8px;
+  outline: none;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  transition: border .5s ease;
+}
+
+.textgroup input:focus {
+  border: 2px solid purple;
+  box-shadow: 0px 0px 14px rgba(0, 0, 0, 0.5);
+}
+
+form {
+  max-width: 360px;
+  width: 100%;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+}
+
+
+.file:hover {
+  border: 2px solid purple;
+  cursor: pointer;
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.5);
+
+}
+
+.file input {
+  opacity: 0;
+}
+
+.text {
+  margin-top: 10px;
+}
+
+
+.text textarea {
+  border-radius: 5px;
+  height: 200px;
+  width: 100%;
+  font-size: 25px;
+  padding: 5px;
+  outline: none;
+  transition: border .5s ease;
+
+}
+
+label {
+  font-size: 20px;
+}
+
+.text textarea:focus {
+  border: 2px solid purple;
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.5);
+}
+
+.textgroup button {
+  margin-top: 10px;
+  padding: 13px 5px;
+  background-color: purple;
+  color: white;
+  font-size: 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.previewimg {
+  width: 100%;
+  height: 100%;
+  margin-top: -20px;
+  object-fit: cover;
+}
+
+.file {
+
+  border: 2px solid #ddd;
+  width: 100%;
+  height: 300px;
+  border-radius: 10px;
+}
+
+/* herosection  */
+
+.herosection {
+  width: 100%;
+  height: 350px;
+  display: block;
+  position: relative;
+  margin-top: -6px;
+}
+
+.herosection::after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  /* z-index: -1; */
+}
+
+.herosection img {
+  width: 98.9vw;
+  height: 100%;
+}
+
+.herosection .content {
+  position: absolute;
+  top: 30px;
+  left: 20%;
+  color: white;
+  z-index: 2;
+}
+
+.herosection .content h1 {
+  font-size: 10vw;
+}
+
+.herosection .content h3 {
+  font-size: 30px;
+  text-align: center;
+}
+
+article h1 {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.cards {
+  width: 100%;
+  display: flex;
+  gap: 25px;
+  margin-top: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+
+}
+
+.box {
+  width: 300px;
+  height: fit-content;
+  /* overflow: hidden; */
+  border-radius: 10px;
+  border: 2px solid #ddd;
+}
+
+.box img {
+  width: 100%;
+  border-radius: 10px;
+  height: 80%;
+}
+
+.box img:hover {
+  transform-style: preserve-3d;
+}
+
+.box .para {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all .8s ease;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.box .newclass {
+  opacity: 1;
+  transition: all .8s ease;
+  background-color: rgba(0, 0, 0, 0.1);
+  transform: translateY(0px);
+
+}
+
+.box {
+  text-decoration: none;
+  color: black;
+}
+
+/* specific Blog  */
+.specific-blog {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0px 80px;
+}
+
+.blog {
+  border-radius: 10px;
+  padding: 25px;
+  /* height: ; */
+}
+
+.blog .image {
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+.blog img {
+  width: 100%;
+  border-radius: 10px;
+  height: 800px;
+  object-fit: cover;
+  box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.4);
+}
+.blog p{
+  line-height: 20px;
+  word-wrap: break-word;
+  word-spacing: 2px;
+}
+
+.change {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 10px;
+
+}
+
+.change button {
+  padding: 8px 16px;
+  font-size: 20px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  background-color: white;
+  color: purple;
+  transition: all .5s ease;
+  cursor: pointer;
+}
+
+.change button:hover {
+  background-color: purple;
+  color: white;
+}
